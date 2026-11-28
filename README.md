@@ -117,6 +117,6 @@ The original day folders and filenames are preserved to avoid breaking existing 
 ## Follow the series
 
 - [DEV Community articles](https://dev.to/ertugrulmutlu)
-- [LinkedIn](https://www.linkedin.com/in/ertuğrul-mutlu)
+- [LinkedIn](https://www.linkedin.com/in/ertugrul-mutlu/)
 
 LeetCode problem names and numbers are used for identification. This is an independent educational repository and is not affiliated with LeetCode.
